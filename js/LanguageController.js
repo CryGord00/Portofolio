@@ -418,11 +418,11 @@
       const altBtn = document.getElementById('cvAltBtn');
       const isEn = lang === 'en';
       const primaryHref = isEn
-        ? 'assets/cv-dimas-pradhitya-en.pdf?v=20261125a'
+        ? 'assets/cv-dimas-pradhitya-en.pdf?v=20261224a'
         : 'assets/cv-dimas-pradhitya.pdf?v=20261123b';
       const altHref = isEn
         ? 'assets/cv-dimas-pradhitya.pdf?v=20261123b'
-        : 'assets/cv-dimas-pradhitya-en.pdf?v=20261125a';
+        : 'assets/cv-dimas-pradhitya-en.pdf?v=20261224a';
       const dlFilename = isEn ? 'CV-Dimas-Pradhitya-EN.pdf' : 'CV-Dimas-Pradhitya-ID.pdf';
 
       if (openBtn) openBtn.setAttribute('href', primaryHref);
