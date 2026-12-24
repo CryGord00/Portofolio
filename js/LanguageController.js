@@ -63,11 +63,12 @@
         'Rekam jejak kompetisi hackathon, kepanitiaan, organisasi kampus, dan sertifikat resmi selama studi Informatika di UMN (klik sertifikat untuk pratinjau).',
       org1Date: 'Hackathon · GDGoC ITB 2026',
       org1Title: 'STACK GDGoC ITB Hackathon 2026',
-      org1Issuer: 'Semifinalist (Team Izin Compe Abangda) · GDGoC ITB (23 Desember 2026)',
+      org1Issuer:
+        'Team Leader · Semifinalist (Team Izin Compe Abangda) · Merancang rencana aplikasi OpportunityHub (Case 1: Smarter Campus & Learning) hingga babak semifinal (23 Des 2026)',
       org1Cat: 'Hackathon · GDGoC ITB',
       org1ModalTitle: 'STACK GDGoC ITB Hackathon 2026 (Semifinalist)',
       org1ModalDesc:
-        'Certificate of Achievement atas pencapaian melaju ke babak semifinal bersama Team Izin Compe Abangda pada STACK GDGoC ITB Hackathon 2026 yang diselenggarakan oleh Google Developer Group on Campus ITB (Bandung, 23 Desember 2026).',
+        'Certificate of Achievement sebagai Team Leader yang melaju ke babak semifinal bersama Team Izin Compe Abangda pada STACK GDGoC ITB Hackathon 2026 (Case 1: Smarter Campus and Learning, Bandung, 23 Desember 2026). Merancang rencana produk OpportunityHub (Personalized Campus Opportunity Aggregator and Eligibility Matcher) berbasis Flutter & Firebase dengan kurasi peluang kampus terstruktur, pengecekan kelayakan rule-based "Am I Eligible?", serta pengingat tenggat otomatis.',
       org2Date: 'Kepanitiaan UMN · 2025',
       org2Title: 'UMN Festival 2025',
       org2Issuer: 'Committee · Universitas Multimedia Nusantara (2 Februari 2026)',
@@ -236,11 +237,12 @@
         'Track record of hackathon competitions, campus organizations, event committees, and official certificates during my Informatics studies at UMN (click any certificate to preview).',
       org1Date: 'Hackathon · GDGoC ITB 2026',
       org1Title: 'STACK GDGoC ITB Hackathon 2026',
-      org1Issuer: 'Semifinalist (Team Izin Compe Abangda) · GDGoC ITB (Dec 23, 2026)',
+      org1Issuer:
+        'Team Leader · Semifinalist (Team Izin Compe Abangda) · Led the OpportunityHub product plan (Case 1: Smarter Campus & Learning) to the semifinals (Dec 23, 2026)',
       org1Cat: 'Hackathon · GDGoC ITB',
       org1ModalTitle: 'STACK GDGoC ITB Hackathon 2026 (Semifinalist)',
       org1ModalDesc:
-        'Certificate of Achievement awarded for advancing to the semifinals with Team Izin Compe Abangda in the STACK GDGoC ITB Hackathon 2026, organized by Google Developer Group on Campus ITB (Bandung, December 23, 2026).',
+        'Certificate of Achievement as Team Leader advancing to the semifinals with Team Izin Compe Abangda in the STACK GDGoC ITB Hackathon 2026 (Case 1: Smarter Campus and Learning, Bandung, December 23, 2026). Led the product planning of OpportunityHub (Personalized Campus Opportunity Aggregator and Eligibility Matcher) with Flutter & Firebase, featuring a structured campus feed, deterministic rule-based "Am I Eligible?" matching, and automated deadline reminders.',
       org2Date: 'UMN Committee · 2025',
       org2Title: 'UMN Festival 2025',
       org2Issuer: 'Committee · Universitas Multimedia Nusantara (Feb 2, 2026)',
