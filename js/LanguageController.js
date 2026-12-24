@@ -57,23 +57,30 @@
       cvBtnDownload: 'Unduh PDF',
       cvBtnAlt: 'CV (English)',
 
-      orgKicker: '02 · Organisasi & Pengalaman Kampus',
-      orgTitleHtml: 'Organisasi<span class="editorial-italic">.</span>',
+      orgKicker: '02 · Prestasi & Organisasi',
+      orgTitleHtml: 'Prestasi <span class="editorial-italic">&amp; Organisasi.</span>',
       orgSub:
-        'Rekam jejak organisasi, kepanitiaan, dan sertifikat kegiatan selama menempuh studi di Universitas Multimedia Nusantara (klik sertifikat untuk pratinjau).',
-      org1Date: 'Kepanitiaan UMN · 2025',
-      org1Title: 'UMN Festival 2025',
-      org1Issuer: 'Committee · Universitas Multimedia Nusantara (2 Februari 2026)',
-      org1Cat: 'Kepanitiaan UMN',
-      org1ModalTitle: 'UMN Festival 2025 (Committee)',
+        'Rekam jejak kompetisi hackathon, kepanitiaan, organisasi kampus, dan sertifikat resmi selama studi Informatika di UMN (klik sertifikat untuk pratinjau).',
+      org1Date: 'Hackathon · GDGoC ITB 2026',
+      org1Title: 'STACK GDGoC ITB Hackathon 2026',
+      org1Issuer: 'Semifinalist (Team Izin Compe Abangda) · GDGoC ITB (23 Desember 2026)',
+      org1Cat: 'Hackathon · GDGoC ITB',
+      org1ModalTitle: 'STACK GDGoC ITB Hackathon 2026 (Semifinalist)',
       org1ModalDesc:
-        'Certificate of Appreciation atas kontribusi sebagai Committee pada rangkaian acara UMN Festival 2025, Universitas Multimedia Nusantara (Tangerang, 2 Februari 2026).',
-      org2Date: 'HMIF · PPIF UMN 2026',
-      org2Title: 'Perkenalan Prodi Informatika (PPIF)',
-      org2Issuer: 'Member of Module · HMIF Universitas Multimedia Nusantara',
-      org2Cat: 'HMIF · PPIF UMN',
-      org2ModalTitle: 'PPIF Informatika UMN 2026 (Member of Module)',
+        'Certificate of Achievement atas pencapaian melaju ke babak semifinal bersama Team Izin Compe Abangda pada STACK GDGoC ITB Hackathon 2026 yang diselenggarakan oleh Google Developer Group on Campus ITB (Bandung, 23 Desember 2026).',
+      org2Date: 'Kepanitiaan UMN · 2025',
+      org2Title: 'UMN Festival 2025',
+      org2Issuer: 'Committee · Universitas Multimedia Nusantara (2 Februari 2026)',
+      org2Cat: 'Kepanitiaan UMN',
+      org2ModalTitle: 'UMN Festival 2025 (Committee)',
       org2ModalDesc:
+        'Certificate of Appreciation atas kontribusi sebagai Committee pada rangkaian acara UMN Festival 2025, Universitas Multimedia Nusantara (Tangerang, 2 Februari 2026).',
+      org3Date: 'HMIF · PPIF UMN 2026',
+      org3Title: 'Perkenalan Prodi Informatika (PPIF)',
+      org3Issuer: 'Member of Module · HMIF Universitas Multimedia Nusantara',
+      org3Cat: 'HMIF · PPIF UMN',
+      org3ModalTitle: 'PPIF Informatika UMN 2026 (Member of Module)',
+      org3ModalDesc:
         'Certificate of Appreciation atas kontribusi dan partisipasi sebagai Member of Module pada Perkenalan Prodi Informatika (PPIF) UMN 2026 bersama HMIF Universitas Multimedia Nusantara.',
 
       projKicker: '03 · Karya Pilihan',
@@ -223,23 +230,30 @@
       cvBtnDownload: 'Download PDF',
       cvBtnAlt: 'CV (Indonesian)',
 
-      orgKicker: '02 · Campus Organizations & Leadership',
-      orgTitleHtml: 'Organizations<span class="editorial-italic">.</span>',
+      orgKicker: '02 · Achievements & Organizations',
+      orgTitleHtml: 'Achievements <span class="editorial-italic">&amp; Organizations.</span>',
       orgSub:
-        'Track record of campus organizations, event committees, and official certificates during my Informatics studies at Universitas Multimedia Nusantara (click any certificate to preview).',
-      org1Date: 'UMN Committee · 2025',
-      org1Title: 'UMN Festival 2025',
-      org1Issuer: 'Committee · Universitas Multimedia Nusantara (Feb 2, 2026)',
-      org1Cat: 'UMN Committee',
-      org1ModalTitle: 'UMN Festival 2025 (Committee)',
+        'Track record of hackathon competitions, campus organizations, event committees, and official certificates during my Informatics studies at UMN (click any certificate to preview).',
+      org1Date: 'Hackathon · GDGoC ITB 2026',
+      org1Title: 'STACK GDGoC ITB Hackathon 2026',
+      org1Issuer: 'Semifinalist (Team Izin Compe Abangda) · GDGoC ITB (Dec 23, 2026)',
+      org1Cat: 'Hackathon · GDGoC ITB',
+      org1ModalTitle: 'STACK GDGoC ITB Hackathon 2026 (Semifinalist)',
       org1ModalDesc:
-        'Certificate of Appreciation for contributing as a Committee member during UMN Festival 2025 at Universitas Multimedia Nusantara (Tangerang, February 2, 2026).',
-      org2Date: 'HMIF · PPIF UMN 2026',
-      org2Title: 'Informatics Orientation Program (PPIF)',
-      org2Issuer: 'Member of Module · HMIF Universitas Multimedia Nusantara',
-      org2Cat: 'HMIF · PPIF UMN',
-      org2ModalTitle: 'PPIF Informatics UMN 2026 (Member of Module)',
+        'Certificate of Achievement awarded for advancing to the semifinals with Team Izin Compe Abangda in the STACK GDGoC ITB Hackathon 2026, organized by Google Developer Group on Campus ITB (Bandung, December 23, 2026).',
+      org2Date: 'UMN Committee · 2025',
+      org2Title: 'UMN Festival 2025',
+      org2Issuer: 'Committee · Universitas Multimedia Nusantara (Feb 2, 2026)',
+      org2Cat: 'UMN Committee',
+      org2ModalTitle: 'UMN Festival 2025 (Committee)',
       org2ModalDesc:
+        'Certificate of Appreciation for contributing as a Committee member during UMN Festival 2025 at Universitas Multimedia Nusantara (Tangerang, February 2, 2026).',
+      org3Date: 'HMIF · PPIF UMN 2026',
+      org3Title: 'Informatics Orientation Program (PPIF)',
+      org3Issuer: 'Member of Module · HMIF Universitas Multimedia Nusantara',
+      org3Cat: 'HMIF · PPIF UMN',
+      org3ModalTitle: 'PPIF Informatics UMN 2026 (Member of Module)',
+      org3ModalDesc:
         'Certificate of Appreciation for contributing as a Member of Module for the Informatics Department Orientation Program (PPIF) UMN 2026 with HMIF Universitas Multimedia Nusantara.',
 
       projKicker: '03 · Selected Work',
@@ -386,6 +400,13 @@
         cert2.setAttribute('data-cert-category', dict.org2Cat);
         cert2.setAttribute('data-cert-title', dict.org2ModalTitle);
         cert2.setAttribute('data-cert-desc', dict.org2ModalDesc);
+      }
+
+      const cert3 = document.querySelector('[data-cert-index="03"]');
+      if (cert3) {
+        cert3.setAttribute('data-cert-category', dict.org3Cat);
+        cert3.setAttribute('data-cert-title', dict.org3ModalTitle);
+        cert3.setAttribute('data-cert-desc', dict.org3ModalDesc);
       }
     }
 

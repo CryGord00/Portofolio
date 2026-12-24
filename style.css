@@ -1672,8 +1672,8 @@ html.is-preloading .lanyard-hint,
 /* 02. Achievements & Certifications Grid */
 .achievement-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .achievement-card {
@@ -1696,7 +1696,7 @@ html.is-preloading .lanyard-hint,
 .achievement-thumb {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 297 / 210;
   border: none;
   border-bottom: 1px solid var(--border);
   background-color: var(--surface-alt);
@@ -1914,11 +1914,12 @@ html.is-preloading .lanyard-hint,
 
   .compact-grid .reveal-block:nth-child(2),
   .stack-grid .reveal-block:nth-child(2),
-  .achievement-grid .reveal-block:nth-child(even) {
+  .achievement-grid .reveal-block:nth-child(2) {
     --reveal-delay: 140ms;
   }
 
-  .stack-grid .reveal-block:nth-child(3) {
+  .stack-grid .reveal-block:nth-child(3),
+  .achievement-grid .reveal-block:nth-child(3) {
     --reveal-delay: 280ms;
   }
 
